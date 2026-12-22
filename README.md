@@ -80,4 +80,4 @@ Control files sit on top: `CLAUDE.md` and `AGENTS.md` (read first), `wiki/schema
 
 ## License
 
-No license has been chosen yet.
+Released under the [MIT License](LICENSE).
